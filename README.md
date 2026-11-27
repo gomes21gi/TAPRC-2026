@@ -33,4 +33,4 @@ O intervalo pode ser alterado pela configuracao `TIMER_SCHEDULE` em `local.setti
 <img width="1887" height="1043" alt="image" src="https://github.com/user-attachments/assets/919c9715-1bac-4a07-915b-f92cff9c315c" />
 
 ### Dashboard
-<img width="1887" height="1043" alt="image" src="" />
+<img width="1887" height="1043" alt="image" src="https://github.com/user-attachments/files/35534950/dashboard-taprc.pdf" />
